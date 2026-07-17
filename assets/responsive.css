@@ -1,0 +1,12 @@
+@media (max-width: 576px) { 
+      
+    /* FOR THE BRAND LOGOS */
+
+    #hero_section {
+            padding-top: 20px;
+    }
+
+     #hero_section img {
+        padding-top: 40px;
+     }
+}

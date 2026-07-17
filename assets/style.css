@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --font-family: "Epilogue", sans-serif;
+  --second-family: "Mulish", sans-serif;
+  --third-family: "Poppins", sans-serif;
+  --font3: "Caveat", sans-serif;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+a {
+    text-decoration: none;
+
+}
+
+ul li{
+    list-style-type: none;
+
+}
+
+.row {
+    display: flex;
+}
+
+
+ 
+nav .container{
+   max-width: 1200px;
+   width: 100%;
+}
+
+/* Hero section start  */
+#hero_section {
+    padding-top:153px;
+}
+
+
+
+#hero_section {
+    justify-content: space-between;
+}
+
+#hero_section p {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 150%;
+  color: #2d2d2d;
+}
+
+
+#hero_section h4 {
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 80px;
+line-height: 113%;
+color: #2d2d2d;
+}
+
+
+#hero_section span {
+   font-family: var(--font-family);
+   font-weight: 400;
+   font-size: 17px;
+   line-height: 159%;
+   color: #2d2d2d;
+}
+
+
+/* Hero section end */
+
+#whole-card {
+    padding-top: 180px;
+    padding-bottom: 140px;
+}
+
+#whole-card .card {
+    width: 249px;
+height: 328px;
+}
+
+#whole-card .card img {
+    width: 130px;
+
+}
+ 
+
+#whole-card .card h5 {
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 27px;
+line-height: 156%;
+text-align: center;
+color: #2d2d2d;
+}
+
+
+#whole-card .card p{
+     font-family: var(--font-family);
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+text-align: center;
+color: #2d2d2d;
+}
+
+
+
+
+
+#whole-card .card {
+    align-items: center;
+}
+
+#whole-card .card {
+width: 269px;
+height: 380px;
+border: 0;
+}
+
+
+ 
+
+
+/* ========================== */
